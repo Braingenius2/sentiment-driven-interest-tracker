@@ -1,8 +1,8 @@
 {
-  "last_collected_utc": "2026-12-07T19:01:25.674183+00:00",
-  "rows": 1157,
-  "distinct_sources": 183,
+  "last_collected_utc": "2026-12-15T01:20:37.135302+00:00",
+  "rows": 1197,
+  "distinct_sources": 187,
   "oldest": "1980-12-26T08:00:00+00:00",
-  "newest": "2026-12-07T15:17:37+00:00",
-  "weekly_periods": 180
+  "newest": "2026-12-14T16:29:38+00:00",
+  "weekly_periods": 182
 }
